@@ -1,0 +1,18 @@
+# Keep the working copy out of Git
+studyspace/
+
+# Dependencies and build output
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Secrets and local environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Temporary files and logs
+**/supabase/.temp/
+**/*.log
+**/src.zip
+**/.agents/
