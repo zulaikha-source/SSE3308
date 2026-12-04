@@ -1,16 +1,83 @@
-# React + Vite
+# StudySpace – Student Task Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 1. Project Description
 
-Currently, two official plugins are available:
+StudySpace is a web-based student task management application developed using React, Vite and Supabase. It helps students organise academic tasks, manage subjects, track daily study goals and improve their productivity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. Technologies Used
 
-## React Compiler
+- React + Vite – Frontend
+- Supabase Authentication – User registration and login
+- Supabase PostgreSQL – Database
+- Supabase Edge Functions – Backend task operations
+- Supabase Realtime – Real-time updates
+- Vercel – Frontend deployment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. Main Features
 
-## Expanding the Oxlint configuration
+- User Registration and Login
+- Task Management (Create, Read, Update and Delete)
+- Subject Management
+- Task Categories and Due Dates
+- Calendar View
+- Pomodoro Study Timer
+- Study Goals and Daily Streak
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 4. Installation and Setup
+
+### Prerequisites
+- Node.js and npm
+- Git
+- Supabase account
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/zulaikha-source/SSE3308.git
+cd SSE3308/SSE3308
+```
+
+### Step 2: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 3: Configure Environment Variables
+
+Create a `.env.local` file in the project root:
+
+```env
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
+
+Replace the placeholder values with your Supabase Project URL and Publishable Key.
+
+### Step 4: Run the Application
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+## 5. Backend Setup
+
+StudySpace uses Supabase for authentication, PostgreSQL database storage, realtime updates and backend operations.
+
+The deployed Supabase Edge Functions are:
+- create-task
+- edit-task
+- toggle-task
+- delete-task
+
+The database uses Row Level Security (RLS) policies to protect user data.
+
+## 6. Deployment
+
+The frontend application is deployed using Vercel.
+
+Live Website: https://studyspace-cyan-nu.vercel.app/
+
+The frontend connects to the Supabase backend using the configured environment variables.
